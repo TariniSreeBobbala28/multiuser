@@ -1,0 +1,16 @@
+/* Container styles */
+main {
+  display: flex;
+  justify-content: center; /* Horizontal centering */
+  align-items: center;     /* Vertical centering */
+  gap: 20px;               /* Space between items */
+  padding: 2rem;
+}
+
+/* Reusable Card Style */
+.card {
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+  background-color: #ffffff;
+}
